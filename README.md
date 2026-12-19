@@ -66,11 +66,15 @@
 
 Fitpet provides a platform that connects pet owners with veterinary services, pet care products, and community resources. The company aims to simplify pet health management by offering scheduling tools, telemedicine consultations, and a marketplace for pet supplies. Fitpet’s services are designed to improve the wellbeing of pets through integrated digital solutions, fostering better communication between owners, veterinarians, and service providers.
 
-**Areas:** Company · Pets · Veterinary · Telemedicine · Marketplace
+**Areas:** Company · Pets · Veterinary · Telehealth · Marketplace
 
 ## Fitpet on APIs.io
 
 Everything profiled for Fitpet is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fitpet/](https://apis.io/providers/fitpet/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [fitpet](https://apis.io/apis/fitpet/fitpet/) — Fitpet Korean site providing pet services
 
 ### Published properties
 
@@ -86,11 +90,11 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/fitpet)
+- [Website](https://fitpet.co.kr)
 
 ## API Evangelist rating
 
-**Kin Score 2.2** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 2.6** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -132,7 +136,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fitpet/](https://apis.io/providers/fitpet/).
 
